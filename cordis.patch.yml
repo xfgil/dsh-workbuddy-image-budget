@@ -1,0 +1,6 @@
+# 模块说明符必须能在 profile 的 node_modules 里解析到。
+# package.json 的依赖键会写成 "dsh-workbuddy-image-budget"（顶层 junction），
+# 所以这里写同名。
+- insert:
+    - id: workbuddy-image-budget
+      name: "dsh-workbuddy-image-budget"
