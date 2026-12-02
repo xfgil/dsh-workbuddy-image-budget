@@ -1,0 +1,50 @@
+{
+  "name": "dsh-workbuddy-image-budget",
+  "version": "0.1.0",
+  "description": "每次 DSH 启动时检查并补回 dsh-connect-workbuddy 的图片预算补丁——插件被 pnpm 重装覆盖后自动补上",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "workbuddy",
+    "image",
+    "offload"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./patch": {
+      "default": "./lib/patch.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/selftest.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xfgil/dsh-workbuddy-image-budget.git"
+  },
+  "homepage": "https://github.com/xfgil/dsh-workbuddy-image-budget#readme",
+  "bugs": {
+    "url": "https://github.com/xfgil/dsh-workbuddy-image-budget/issues"
+  },
+  "private": true,
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
